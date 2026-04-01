@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ordering System - Frontend</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ordering System</h1>
+
+    <div id="auth-section" class="card">
+      <div id="auth-forms">
+        <div class="form-block">
+          <h2>Register</h2>
+          <input id="reg-fullName" placeholder="Full name">
+          <input id="reg-email" placeholder="Email">
+          <input id="reg-password" placeholder="Password" type="password">
+          <button id="btn-register">Register</button>
+        </div>
+
+        <div class="form-block">
+          <h2>Login</h2>
+          <input id="login-email" placeholder="Email">
+          <input id="login-password" placeholder="Password" type="password">
+          <button id="btn-login">Login</button>
+        </div>
+      </div>
+
+      <div id="auth-info" class="hidden">
+        <p id="welcome"></p>
+        <button id="btn-logout">Logout</button>
+      </div>
+    </div>
+
+    <div id="controls" class="card hidden">
+      <button id="show-create">New Order</button>
+      <button id="show-all">View All Orders</button>
+      <button id="show-my">View My Orders</button>
+      <span id="ban-info" class="ban"></span>
+    </div>
+
+    <div id="create-order" class="card hidden">
+      <h2>Create Order</h2>
+      <input id="order-desc" placeholder="Description">
+      <input id="order-amount" placeholder="Total amount" type="number">
+      <button id="btn-create-order">Place Order</button>
+    </div>
+
+    <div id="orders-list" class="card hidden">
+      <h2>All Orders</h2>
+      <div id="all-orders"></div>
+    </div>
+
+    <div id="my-orders-list" class="card hidden">
+      <h2>My Orders</h2>
+      <div id="my-orders"></div>
+    </div>
+
+    <div id="messages"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
